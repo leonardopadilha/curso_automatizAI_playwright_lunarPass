@@ -14,7 +14,8 @@
   "scripts": {
     "test": "yarn playwright test",
     "test:ui": "yarn playwright test --ui",
-    "test:ch": "yarn playwright test --project=chromium",
+    "test:mc": "yarn playwright test --project=mission-control",
+    "test:sf": "yarn playwright test --project=storefront",
     "test:debug": "yarn playwright test --debug",
     "test:cod": "yarn playwright codegen",
     "go": "claude",
