@@ -1,12 +1,7 @@
 import { test, expect } from '../../support'
 
 import { LunarBase, Mission, Reservation, Ticket } from '../../support/types'
-import {
-  cleanAndInsertLunarBase,
-  cleanAndInsertMission,
-  insertReservation,
-  insertTickets
-} from '../../support/db'
+import { cleanAndInsertLunarBase, cleanAndInsertMission, insertReservation, insertTickets } from '../../support/db'
 import { formatDate } from '../../support/helpers'
 
 test('Buscar missões para todas as bases lunares disponíveis', async ({ app }) => {
@@ -156,7 +151,7 @@ test('Missão esgotada aparece nos resultados sem opção de reserva', async ({ 
     userId: null,
     missionId: mission.id,
     reservationCode: 'SLN729',
-    contactEmail: 'papito@teste.com',
+    contactEmail: 'leonardo@teste.com',
     totalPrice: 4000.00,
     status: 'confirmed'
   }
